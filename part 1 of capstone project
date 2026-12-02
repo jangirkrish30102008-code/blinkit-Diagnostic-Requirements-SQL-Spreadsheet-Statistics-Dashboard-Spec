@@ -1,0 +1,16 @@
+Part A 
+1. Stakeholder grid -
+the director of was said that he want to "Build me a real-time dashboard of every late order across all stores." , In the table six stake holder is present here the and these are my Senior folks and they have consult me and they want the build me a dashboard and we said in senior boss we give some example of dark-store manager and rider-fleet lead and the finance team, the data team, the category team) with their interest level (cares less / cares a lot), their influence (cannot change the work / can change, approve or block it), They can include in the  Keep Satisfied or Manage Closely ,Doing work and at without consult all the senior person at the end they can say to redo all the dashboard if they don'tgotlike they want so consult them and doing after all the work,
+
+ 2 . Question and playback 
+ - After the consult part we were ask few question about the dashboard and ask what do you to do what is hard ,what will be do today , like types all the Question and after the ask question we playback to explain what we understand and give the short paragraph what will be expression the in own 
+
+ 3.Ask → Need → Build. --
+
+ > -In this section we saw about the necessary need for build the dashboard from the data analytics and he asks some question about the need of data analytics in the need of section we included three row mapping , Need the source of the dashboard ,For example of 'Real time dashboard ""know within days, not months, which cluster to act on" → "a weekly view by cluster and hour band"). Then one need statement in the form "[Stakeholder] needs to [action] [frequency] so that [outcome]." for the help of need we build the project , In the need output of the dashboard and some action about it ,
+
+
+
+4.KPI definition.
+
+ --> Here the main concept that define the KPI whose are the Sub-10-Minute Compliance with every is define the range of data and in these KPI field in name of dataset and we are defination the question and we use the ,cut the target by you , In These formula we use that complex where we use <=10 the range we get the range we find the data whose more Greather than 10 who we get the data and make the data Map greather then 10 and after that we get the Map in according the head of sales and data works The KPI formula , delivery_minutes <= 10, delivered orders only, and the target of 80%.
