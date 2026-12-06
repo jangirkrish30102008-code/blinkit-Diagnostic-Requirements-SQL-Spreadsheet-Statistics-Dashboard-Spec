@@ -6,4 +6,5 @@
                from orders1
                where status = 'Delivered'; 
 
-
+                SELECT* from orders
+                where delivery_minutes < 10;
