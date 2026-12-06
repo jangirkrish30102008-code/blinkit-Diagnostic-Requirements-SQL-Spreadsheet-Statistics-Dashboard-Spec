@@ -1,1 +1,9 @@
+ Part B — SQL: Segmentation & Exports 
+
+
+1.That are few code for SQL in capstone project
+               "SELECT order_id,order_date,status, delivery_minutes - 10 AS minutes_over_sla 
+               from orders1
+               where status = 'Delivered'; 
+
 
